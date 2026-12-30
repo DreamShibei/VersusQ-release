@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "versusq-vllm-motion"
+version = "0.1.0"
+description = "Expose VersusQ's SlowFast motion pathway to vLLM workers during GRPO rollouts"
+requires-python = ">=3.9"
+
+[project.entry-points."vllm.general_plugins"]
+versusq_motion = "versusq_vllm_motion:register"
+
+[tool.setuptools]
+packages = ["versusq_vllm_motion"]

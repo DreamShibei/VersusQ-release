@@ -1,0 +1,13 @@
+weights/
+ckpt/
+results/
+datasets/
+data/slowfast_features/
+eval/result_files/
+eval/correlation_results_*.json
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+data/motion_manifest.json
+*.states/

@@ -1,0 +1,5 @@
+-r requirements-eval.txt
+deepspeed==0.18.8
+vllm==0.11.0
+-e ./vllm_motion_plugin
+# Once torch is installed, run pip install flash-attn==2.8.3 --no-build-isolation

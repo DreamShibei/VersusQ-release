@@ -1,0 +1,16 @@
+# Linux GPU environment. Install the CUDA 12.9 torch wheels first if needed.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+qwen-vl-utils==0.0.14
+pytorchvideo==0.1.5
+decord==0.6.0
+safetensors
+scipy
+huggingface-hub==0.36.2
+trl==0.24.0
+datasets==3.6.0
+peft==0.18.1
+accelerate==1.13.0
+modelscope==1.35.1
+-e ./ms-swift
